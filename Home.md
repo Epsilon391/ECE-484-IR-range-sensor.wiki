@@ -12,7 +12,12 @@ This project is meant to demonstrate how an IR sensor can be used. It will track
 
 ### IR Sensor
 The sensor that I used (Amazon): https://a.co/d/8SbIBJY
+
 <img src="https://m.media-amazon.com/images/I/71gonEzpcAL._SX522_.jpg" alt="IR sensor" width="500px" height="500px">
 
+### LCD
+I used the LCD1602 that usually comes with Arduino kits such as this one: https://a.co/d/0Mk4GIX
+
+
 ## Wiring
-<img src="https://github.com/Epsilon391/ECE-484-IR-range-sensor/assets/85028735/60277d7a-aabe-4511-b548-a59f4f126b7e" width="500px" height="500px")
+<img src="https://github.com/Epsilon391/ECE-484-IR-range-sensor/assets/85028735/60277d7a-aabe-4511-b548-a59f4f126b7e" width="500px" height="500px">
