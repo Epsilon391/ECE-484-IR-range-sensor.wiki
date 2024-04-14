@@ -15,4 +15,4 @@ The sensor that I used (Amazon): https://a.co/d/8SbIBJY
 <img src="https://m.media-amazon.com/images/I/71gonEzpcAL._SX522_.jpg" alt="IR sensor" width="500px" height="500px">
 
 ## Wiring
-![Wiring Diagram](Images/IR_circuit.png)
+[[Images/IR_circuit.png]]
