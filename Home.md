@@ -1,7 +1,7 @@
 # Infrared Range Sensor
 ## Project Goal
 
-This project is meant to demonstrate how an IR sensor can be used. It will track how long an object is detected in front of the sensor.
+This project is meant to demonstrate how an IR sensor can be used. It will track how long an object is detected in front of the sensor. The cumulative time of detection will be shown on the display.
 
 ## Parts
 * IR Sensor
@@ -25,7 +25,8 @@ I used the LCD1602 that usually comes with Arduino kits such as this one: https:
 ## Notes
 
 * The IR sensor tends to not be able to reliably measure objects that pass in front of it for less than 10 MS. 
-* Rounded objects tend to be harder to detect
+* Rounded objects tend to be harder to detect.
+* The demo will show how object shape and material can change detectability.
 
 ## Demo
 https://youtu.be/HABE9nxan50?si=V0afdKeBcF2bgZoQ
