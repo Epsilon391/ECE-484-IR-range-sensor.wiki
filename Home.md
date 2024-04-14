@@ -21,3 +21,11 @@ I used the LCD1602 that usually comes with Arduino kits such as this one: https:
 
 ## Wiring
 <img src="https://github.com/Epsilon391/ECE-484-IR-range-sensor/assets/85028735/60277d7a-aabe-4511-b548-a59f4f126b7e" width="500px" height="500px">
+
+## Notes
+
+* The IR sensor tends to not be able to reliably measure objects that pass in front of it for less than 10 MS. 
+* Rounded objects tend to be harder to detect
+
+## Demo
+https://youtu.be/HABE9nxan50?si=V0afdKeBcF2bgZoQ
